@@ -40,7 +40,7 @@ Prophet
 Models will be evaluated to identify suitable approaches for different datasets and forecasting objectives.
 
 Project Structure
-text
+
 Profit-Analyser-AI/
 │
 ├── app.py
@@ -74,6 +74,7 @@ Profit-Analyser-AI/
 ├── requirements.txt
 ├── README.md
 └── LICENSE
+
 
 Technologies Used
 Technology	Purpose
